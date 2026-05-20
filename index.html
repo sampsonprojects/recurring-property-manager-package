@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recurring Property Manager Package</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+html { box-sizing: border-box; }
+*, *:before, *:after { box-sizing: inherit; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif; background: #050505; color: #f8f5ef; line-height: 1.5; }
+a { color: inherit; }
+.page { min-height: 100vh; background: radial-gradient(circle at top left, rgba(201, 161, 80, 0.25), transparent 34%), linear-gradient(135deg, #050505 0%, #111 55%, #050505 100%); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 44px 22px 64px; }
+.nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0 38px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.logo { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, #f6dc98, #a67822); box-shadow: 0 0 38px rgba(201,161,80,.32); }
+.pill { display: inline-flex; align-items: center; border: 1px solid rgba(246, 220, 152, .28); color: #f6dc98; border-radius: 999px; padding: 8px 12px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; background: rgba(255,255,255,.035); }
+.hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 32px; align-items: center; }
+h1 { font-size: clamp(40px, 7vw, 76px); line-height: .94; margin: 0 0 20px; letter-spacing: -0.06em; }
+h2 { font-size: clamp(28px, 4vw, 44px); line-height: 1; margin: 0 0 16px; letter-spacing: -0.04em; }
+h3 { margin: 0 0 10px; font-size: 19px; }
+p { color: #c9c1b5; margin: 0 0 14px; }
+.lead { font-size: 19px; max-width: 720px; color: #e5ddd1; }
+.card { border: 1px solid rgba(246, 220, 152, .18); background: rgba(255,255,255,.045); border-radius: 24px; padding: 24px; box-shadow: 0 24px 80px rgba(0,0,0,.38); }
+.gold-card { background: linear-gradient(145deg, rgba(246,220,152,.18), rgba(255,255,255,.04)); }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 28px; }
+.grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.metric { font-size: 34px; font-weight: 800; color: #f6dc98; letter-spacing: -0.04em; }
+.kicker { color: #f6dc98; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; font-weight: 800; margin-bottom: 10px; }
+.section { padding: 58px 0 0; }
+ul { margin: 12px 0 0; padding-left: 18px; color: #d8d0c4; }
+li { margin: 8px 0; }
+.cta { display: inline-flex; text-decoration: none; background: linear-gradient(135deg, #f6dc98, #b8862f); color: #090909; font-weight: 800; border-radius: 14px; padding: 13px 18px; box-shadow: 0 16px 44px rgba(201,161,80,.25); }
+.table { display: grid; gap: 10px; margin-top: 18px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; border: 1px solid rgba(255,255,255,.09); border-radius: 16px; padding: 14px; background: rgba(255,255,255,.035); }
+.label { color: #f6dc98; font-weight: 800; }
+.muted { color: #978f83; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.field { display: grid; gap: 8px; }
+.field label { color: #f6dc98; font-size: 12px; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; }
+input, select, textarea { width: 100%; background: rgba(255,255,255,.06); color: #fff; border: 1px solid rgba(246,220,152,.18); border-radius: 14px; padding: 13px 14px; font: inherit; }
+textarea { min-height: 110px; resize: vertical; }
+select option { background: #111; color: #fff; }
+.status { display: inline-flex; align-items: center; gap: 8px; color: #f6dc98; font-size: 13px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #f6dc98; box-shadow: 0 0 18px rgba(246,220,152,.7); }
+@media (max-width: 860px) { .hero, .grid, .grid.two, .form-grid, .row { grid-template-columns: 1fr; } .wrap { padding: 28px 16px 44px; } }
+</style>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div class="page"><main class="wrap">
+<nav class="nav"><div class="brand"><div class="logo"></div><span>San Francisco Handyman Clean Up</span></div><span class="pill">Gold Standard Package</span></nav>
+<section class="hero">
+<div><div class="kicker">For apartment communities and property managers</div><h1>Dumpster areas handled before they become a resident problem.</h1><p class="lead">A recurring cleanup service for overflowing bins, bulky items, illegal dumping, and manager ready property presentation.</p><a class="cta" href="#packages">View packages</a></div>
+<div class="card gold-card"><div class="status"><span class="dot"></span>Built from the Richmond Village operating model</div><div class="grid" style="grid-template-columns:1fr; margin-top:20px"><div><div class="metric">$680</div><p>Baseline visit for 8 containers at $85 each.</p></div><div><div class="metric">2x weekly</div><p>Recurring cadence before extras.</p></div><div><div class="metric">Photo proof</div><p>Before and after documentation for manager confidence.</p></div></div></div>
+</section>
+<section class="section"><h2>What the service solves</h2><div class="grid"><div class="card"><h3>Overflow control</h3><p>Remove loose trash and overflow before it attracts complaints, pests, or outside dumping.</p></div><div class="card"><h3>Bulky item removal</h3><p>Handle couches, mattresses, appliances, fridges, and mixed piles with clear itemized pricing.</p></div><div class="card"><h3>Manager ready visuals</h3><p>Leave dumpster areas clean enough for regional managers, ownership, residents, and prospects.</p></div></div></section>
+<section id="packages" class="section"><h2>Recommended packages</h2><div class="grid"><div class="card"><div class="kicker">Package 1</div><h3>Basic Recurring Cleanup</h3><ul><li>Pull and reset containers.</li><li>Clean overflow around stations.</li><li>Sweep and stage the area.</li><li>Before and after photos.</li></ul></div><div class="card gold-card"><div class="kicker">Package 2</div><h3>Cleanup plus Bulky Items</h3><ul><li>Everything in Basic.</li><li>Itemized bulky removal.</li><li>Weekly invoice summary.</li><li>Best fit for Richmond Village style properties.</li></ul></div><div class="card"><div class="kicker">Package 3</div><h3>Compliance Sorting Support</h3><ul><li>Daily or near daily site support.</li><li>Trash and recycling separation.</li><li>Best fit for San Francisco and Berkeley rules.</li><li>Escalation process for large dumps.</li></ul></div></div></section>
+<section class="section"><h2>Standard extra item pricing</h2><div class="table"><div class="row"><div class="label">Couch</div><div>$185 per couch</div></div><div class="row"><div class="label">Mattress</div><div>$126 per mattress</div></div><div class="row"><div class="label">Washer or dryer</div><div>$210 per unit</div></div><div class="row"><div class="label">Fridge</div><div>$252 per fridge</div></div><div class="row"><div class="label">Mixed pile of junk</div><div>$350 to $630 based on size, weight, and dump fee exposure</div></div></div></section>
+<section class="section"><div class="card gold-card"><h2>Manager promise</h2><p class="lead">We document what we found, clean what others leave behind, and give property managers a reliable cleanup partner they do not have to chase.</p></div></section>
+</main></div>
+</body></html>
